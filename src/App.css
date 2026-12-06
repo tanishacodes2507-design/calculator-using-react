@@ -1,0 +1,45 @@
+.calculator-card {
+  width: 100%;
+  max-width: 360px;
+  background-color: #f4f5f8;
+  border-radius: 30px;
+  padding: 26px 24px 30px;
+  box-shadow: 0 20px 45px rgba(38, 30, 58, 0.14);
+}
+
+.card-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 18px;
+  padding: 0 4px;
+}
+
+.card-title {
+  font-size: 20px;
+  font-weight: 700;
+  color: #2c233d;
+}
+
+.header-dots {
+  display: flex;
+  gap: 7px;
+}
+
+.dot {
+  width: 10px;
+  height: 10px;
+  border-radius: 50%;
+}
+
+.dot-blue {
+  background-color: #b8ccf0;
+}
+
+.dot-purple {
+  background-color: #c5a8e6;
+}
+
+.dot-grey {
+  background-color: #d0d5dd;
+}

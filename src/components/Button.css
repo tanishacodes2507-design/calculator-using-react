@@ -1,0 +1,30 @@
+.calc-btn {
+  height: 60px;
+  border: none;
+  border-radius: 16px;
+  font-size: 20px;
+  font-weight: 600;
+  color: #2c233d;
+  background-color: #e4e7ec;
+  cursor: pointer;
+  box-shadow: 0 4px 10px rgba(44, 35, 61, 0.08);
+  transition: transform 0.1s ease;
+}
+
+.calc-btn:active {
+  transform: scale(0.96);
+}
+
+.btn-blue {
+  background-color: #b8ccf0;
+  color: #1f2d4a;
+}
+
+.btn-purple {
+  background-color: #c5a8e6;
+  color: #2b1a40;
+}
+
+.btn-span-two {
+  grid-column: span 2;
+}
